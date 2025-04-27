@@ -12,4 +12,4 @@ This page seeks to provide the user with a set of 7 commonly used dice to be abl
 ![image](https://github.com/user-attachments/assets/46d30049-90ce-40c5-b01e-3f98468f3af8)
 <br>
 The user can choose one of these select dice and then press the 'Roll Dice' button to be able to get an appropriate random result within the range that the selected dice can provide<br>
-For example if you choose a D20, then you will be provided with a random roll result in the range of 1 - 20
+**For example if you choose a D20, then you will be provided with a random roll result in the range of 1 - 20**
